@@ -23,10 +23,10 @@ from google.auth import default
 # ============================================================================
 
 # PASTE YOUR NPS API KEY HERE (get one at https://www.nps.gov/subjects/developer/get-started.htm)
-API_KEY = "PASTE_YOUR_NPS_API_KEY_HERE"
+API_KEY = "8LGPyhmKafAEY46yScTLCMKuDSfIhNS48ZHRZjA1"
 
 # PASTE YOUR GOOGLE SHEET URL HERE (must have edit access)
-SHEET_URL = "PASTE_YOUR_GOOGLE_SHEET_URL_HERE"
+SHEET_URL = "https://docs.google.com/spreadsheets/d/1bS3zvTET3wFnWGBBZbdTfsLm-2G81xuUunk33a-c9IM/edit?usp=sharing"
 
 # ============================================================================
 # AUTHENTICATION
